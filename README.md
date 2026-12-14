@@ -1,4 +1,4 @@
-# Regression models
+# Analysis Code for the paper Experimental Evidence of Successful LLM Facilitation in Group Decision-Making
 
 Reproduces the statistics, tables and figures in the manuscript.
 
