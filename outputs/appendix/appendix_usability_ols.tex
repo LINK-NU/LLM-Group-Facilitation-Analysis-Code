@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{OLS regressions of facilitator-usability ratings on condition}
+\label{tab:app_usability_ols}
+\begin{tabular}{lccccc}
+\toprule
+Item & Group LLM & 95\% CI & \textit{z} & \textit{p} & \textit{p}$_{\mathrm{BH}}$ \\
+\midrule
+Summaries & 0.25 & [0.01, 0.50] & 2.01 & 0.044 & 0.050 \\
+Encouraged sharing & 0.43 & [0.15, 0.72] & 2.98 & 0.003 & 0.010 \\
+Raised alternatives & 0.25 & [$-$0.01, 0.51] & 1.90 & 0.057 & 0.057 \\
+Felt collaborative & 0.56 & [0.25, 0.86] & 3.61 & $<$0.001 & 0.002 \\
+Satisfaction & 0.37 & [0.10, 0.64] & 2.71 & 0.007 & 0.011 \\
+Quality & 0.38 & [0.12, 0.63] & 2.90 & 0.004 & 0.010 \\
+Would recommend & 0.36 & [0.11, 0.62] & 2.79 & 0.005 & 0.011 \\
+Use again & 0.31 & [0.05, 0.57] & 2.38 & 0.017 & 0.023 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note.} Each row is a separate OLS regression of the item rating (1--5 Likert) on condition, one observation per participant ($N = 276$ participants in 92 groups). Entries are the Group LLM coefficient, i.e.\ the difference in mean rating relative to Individual LLM (the reference). Confidence intervals, Wald \textit{z} statistics and two-sided \textit{p}-values use cluster-robust standard errors by group. \textit{p}$_{\mathrm{BH}}$: Benjamini--Hochberg false discovery rate adjustment across the eight items. Each item has a single contrast, so no within-outcome (Holm) adjustment applies.
+\end{minipage}
+\end{table}

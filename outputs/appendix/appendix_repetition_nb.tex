@@ -1,0 +1,51 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Negative binomial regression of public-attribute repetition}
+\label{tab:app_repetition_nb}
+\begin{tabular}{lc}
+\toprule
+ & Public-attribute repeats \\
+\midrule
+Individual LLM & 0.49 \\
+ & [0.29, 0.80] \\
+ & \textit{z} = $-$2.82 \\
+ & \textit{p} = 0.005 \\
+ & \textit{p}$_{\mathrm{Holm}}$ = 0.009 \\[3pt]
+Group LLM & 0.63 \\
+ & [0.39, 1.02] \\
+ & \textit{z} = $-$1.88 \\
+ & \textit{p} = 0.060 \\
+ & \textit{p}$_{\mathrm{Holm}}$ = 0.060 \\[3pt]
+Group LLM vs Individual LLM & 1.30 \\
+ & [0.79, 2.14] \\
+ & \textit{z} = 1.01 \\
+ & \textit{p} = 0.310 \\[3pt]
+Distinct attributes surfaced & 1.21 \\
+ & [1.15, 1.28] \\
+ & \textit{z} = 7.04 \\
+ & \textit{p} $<$ 0.001 \\[3pt]
+Human messages & 1.03 \\
+ & [1.01, 1.05] \\
+ & \textit{z} = 3.77 \\
+ & \textit{p} $<$ 0.001 \\[3pt]
+Constant (baseline rate) & 0.20 \\
+ & [0.10, 0.40] \\
+ & \textit{z} = $-$4.56 \\
+ & \textit{p} $<$ 0.001 \\[3pt]
+\midrule
+Observations (groups) & 138 \\
+Log-likelihood & $-$254.36 \\
+Pseudo $R^2$ (McFadden) & 0.150 \\
+LR $\chi^2$ (df) & 89.54 (4) \\
+LR test \textit{p} & $<$ 0.001 \\
+Dispersion $\alpha$ [95\% CI] & 0.79 [0.45, 1.13] \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note.} Entries are incidence rate ratios with 95\% confidence intervals in brackets, Wald \textit{z} statistics and two-sided \textit{p}-values. No Facilitation is the reference category; the Group LLM vs Individual LLM row is a Wald contrast on the same model. \textit{p}$_{\mathrm{Holm}}$: Holm-adjusted across the two condition contrasts. Outcome: mentions of public attributes beyond the first mention of each attribute (human messages only).
+\end{minipage}
+\end{table}

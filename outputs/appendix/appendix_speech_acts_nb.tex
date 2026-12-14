@@ -1,0 +1,49 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Negative binomial regressions of communicative function message counts on condition}
+\label{tab:app_speech_acts_nb}
+\begin{tabular}{lccccc}
+\toprule
+ & \shortstack{Elicit\\information} & \shortstack{Nonspecific\\information} & \shortstack{Specific\\information} & \shortstack{Consensus\\messages} & \shortstack{Coordination\\messages} \\
+\midrule
+Individual LLM & 0.87 & 0.87 & 0.90 & 1.57 & 1.19 \\
+ & [0.64, 1.19] & [0.64, 1.18] & [0.66, 1.21] & [1.16, 2.11] & [0.82, 1.71] \\
+ & \textit{z} = $-$0.86 & \textit{z} = $-$0.90 & \textit{z} = $-$0.71 & \textit{z} = 2.96 & \textit{z} = 0.91 \\
+ & \textit{p} = 0.388 & \textit{p} = 0.367 & \textit{p} = 0.478 & \textit{p} = 0.003 & \textit{p} = 0.361 \\
+ & \textit{p}$_{\mathrm{Holm}}$ = 0.430 & \textit{p}$_{\mathrm{Holm}}$ = 0.367 & \textit{p}$_{\mathrm{Holm}}$ = 0.956 & \textit{p}$_{\mathrm{Holm}}$ = 0.004 & \textit{p}$_{\mathrm{Holm}}$ = 0.361 \\
+ & \textit{p}$_{\mathrm{BH}}$ = 0.529 & \textit{p}$_{\mathrm{BH}}$ = 0.529 & \textit{p}$_{\mathrm{BH}}$ = 0.597 & \textit{p}$_{\mathrm{BH}}$ = 0.023 & \textit{p}$_{\mathrm{BH}}$ = 0.529 \\[3pt]
+Group LLM & 0.82 & 0.65 & 1.07 & 1.59 & 1.54 \\
+ & [0.61, 1.12] & [0.48, 0.89] & [0.80, 1.44] & [1.18, 2.12] & [1.10, 2.15] \\
+ & \textit{z} = $-$1.24 & \textit{z} = $-$2.71 & \textit{z} = 0.45 & \textit{z} = 3.09 & \textit{z} = 2.51 \\
+ & \textit{p} = 0.215 & \textit{p} = 0.007 & \textit{p} = 0.651 & \textit{p} = 0.002 & \textit{p} = 0.012 \\
+ & \textit{p}$_{\mathrm{Holm}}$ = 0.430 & \textit{p}$_{\mathrm{Holm}}$ = 0.014 & \textit{p}$_{\mathrm{Holm}}$ = 0.956 & \textit{p}$_{\mathrm{Holm}}$ = 0.004 & \textit{p}$_{\mathrm{Holm}}$ = 0.024 \\
+ & \textit{p}$_{\mathrm{BH}}$ = 0.461 & \textit{p}$_{\mathrm{BH}}$ = 0.034 & \textit{p}$_{\mathrm{BH}}$ = 0.751 & \textit{p}$_{\mathrm{BH}}$ = 0.023 & \textit{p}$_{\mathrm{BH}}$ = 0.046 \\[3pt]
+Group LLM vs Individual LLM & 0.94 & 0.75 & 1.19 & 1.01 & 1.30 \\
+ & [0.69, 1.30] & [0.54, 1.03] & [0.88, 1.61] & [0.78, 1.31] & [0.93, 1.81] \\
+ & \textit{z} = $-$0.35 & \textit{z} = $-$1.77 & \textit{z} = 1.16 & \textit{z} = 0.08 & \textit{z} = 1.54 \\
+ & \textit{p} = 0.725 & \textit{p} = 0.076 & \textit{p} = 0.246 & \textit{p} = 0.940 & \textit{p} = 0.123 \\
+ & \textit{p}$_{\mathrm{BH}}$ = 0.777 & \textit{p}$_{\mathrm{BH}}$ = 0.229 & \textit{p}$_{\mathrm{BH}}$ = 0.461 & \textit{p}$_{\mathrm{BH}}$ = 0.940 & \textit{p}$_{\mathrm{BH}}$ = 0.307 \\[3pt]
+Human Messages & 2.81 & 2.32 & 2.70 & 2.00 & 2.76 \\
+ & [2.07, 3.81] & [1.68, 3.20] & [2.01, 3.63] & [1.53, 2.62] & [2.00, 3.80] \\
+ & \textit{z} = 6.62 & \textit{z} = 5.11 & \textit{z} = 6.55 & \textit{z} = 5.02 & \textit{z} = 6.19 \\
+ & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 \\[3pt]
+Constant & 0.09 & 0.32 & 0.17 & 0.16 & 0.05 \\
+ & [0.03, 0.25] & [0.11, 0.93] & [0.06, 0.47] & [0.07, 0.42] & [0.01, 0.14] \\
+ & \textit{z} = $-$4.60 & \textit{z} = $-$2.10 & \textit{z} = $-$3.45 & \textit{z} = $-$3.80 & \textit{z} = $-$5.44 \\
+ & \textit{p} $<$ 0.001 & \textit{p} = 0.036 & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 & \textit{p} $<$ 0.001 \\[3pt]
+\midrule
+Observations (groups) & 138 & 138 & 138 & 138 & 138 \\
+Log-likelihood & $-$250.24 & $-$326.47 & $-$332.73 & $-$231.78 & $-$207.42 \\
+Pseudo $R^2$ (McFadden) & 0.073 & 0.043 & 0.057 & 0.067 & 0.087 \\
+LR $\chi^2$ (df) & 39.63 (3) & 29.21 (3) & 40.18 (3) & 33.49 (3) & 39.77 (3) \\
+LR test \textit{p} & $<$ 0.001 & $<$ 0.001 & $<$ 0.001 & $<$ 0.001 & $<$ 0.001 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\begin{minipage}{0.95\linewidth}\footnotesize
+\textit{Note.} Entries are incidence rate ratios with 95\% confidence intervals in brackets, Wald \textit{z} statistics and two-sided \textit{p}-values. No Facilitation is the reference category; the Group LLM vs Individual LLM row is a Wald contrast on the same model. \textit{p}$_{\mathrm{Holm}}$: Holm-adjusted across the two condition contrasts within each outcome. \textit{p}$_{\mathrm{BH}}$: Benjamini--Hochberg false discovery rate adjustment across all 15 condition contrasts of the five communicative functions. Negative binomial regressions, one observation per group; each outcome is the number of human messages with the given communicative function.
+\end{minipage}
+\end{table}
